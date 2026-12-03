@@ -1,0 +1,10 @@
+{"notices": [
+  {"id": "EXAMPLE-2026-0001", "issued": "2026-01-15", "publisher": "example-lab",
+   "models": ["example-lab/chat-7b@1.0", "example-lab/chat-7b@1.1"], "severity": "high",
+   "summary": "Fictional example: safety filter can be bypassed with a known prompt pattern.",
+   "action": "upgrade", "replacement": "example-lab/chat-7b@1.2",
+   "references": ["https://example.org/advisory/0001"]},
+  {"id": "EXAMPLE-2026-0002", "issued": "2026-02-01", "publisher": "example-lab",
+   "models": ["example-lab/embed-small"], "severity": "moderate",
+   "summary": "Fictional example: tokenizer bug corrupts non Latin scripts.", "action": "stop-use"}
+]}
